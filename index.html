@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Meu Jogo de Boxe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="musicaintro" autoplay loop>
+    <source src="musica/intro.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="musicafundo" loop>
+    <source src="musica/fundo.mp3" type="audio/mpeg">
+</audio>
+
+<h1>Lute contra o Number One</h1>
+
+<img id="boxeador" src="imagens/parado.jpg" width="200">
+
+<p id="vida">Vida do jogador: 10</p>
+<progress id="barraJogador" value="10" max="10"></progress>
+
+<p id="Vidadoinimigo">Vida do inimigo: 10</p>
+<progress id="barraInimigo" value="10" max="10"></progress>
+<br>
+<button onclick="jabzinho()" id="Jab">Jab</button>
+<button onclick="direto()" id="Direto">Direto</button>
+
+<script src="game.js"></script>
+
+</body>
+
+</html>
